@@ -1,0 +1,17 @@
+HỢP ĐỒNG DỊCH VỤ DEMO — DỮ LIỆU GIẢ LẬP
+Không dùng cho giao dịch thật.
+
+Điều 1. Phạm vi
+Bên A cung cấp dịch vụ xử lý dữ liệu theo danh mục đã thống nhất.
+
+Điều 2. Thanh toán
+Bên B thanh toán 10.000.000 VND trong vòng 15 ngày kể từ ngày nhận hóa đơn.
+
+Điều 3. Bảo mật
+Hai bên bảo mật dữ liệu trao đổi trong thời hạn 12 tháng.
+
+Điều 4. Báo cáo
+Bên A gửi báo cáo tiến độ mỗi tuần.
+
+Điều 5. Chấm dứt
+Mỗi bên thông báo bằng văn bản trước 30 ngày khi chấm dứt dịch vụ.
