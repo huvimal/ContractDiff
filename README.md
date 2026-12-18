@@ -59,7 +59,7 @@ npm run dev
 
 Checks: `npm test` for the engine, `npm run bench` for the planted edits, and `npm run build && npm run e2e` for the app in a real browser with Word and PDF files.
 
-`netlify.toml` is included. Import the repository on Netlify and it deploys without further settings.
+The site is static. To publish it on GitHub Pages, open Settings > Pages and set Source to GitHub Actions. `netlify.toml` is ready for Netlify.
 
 ## Limits
 
