@@ -1,20 +1,30 @@
-name: ContractDiff checks
-on: [push, pull_request]
+name: checks
+on:
+  push:
+    branches: [main]
+  pull_request:
 permissions:
   contents: read
 jobs:
-  test:
-    runs-on: ubuntu-24.04
+  app:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with: {node-version: 22, cache: npm}
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - run: npm run bench
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
+  python:
+    runs-on: ubuntu-latest
+    defaults: {run: {working-directory: python}}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
-        with:
-          python-version: '3.11'
-      - run: python -m pip install -r requirements.txt
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests -v
       - run: python evaluate.py --output reports/ci.json
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with:
-          name: contractdiff-alignment-report
-          path: reports/
